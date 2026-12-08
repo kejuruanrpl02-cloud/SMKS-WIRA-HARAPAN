@@ -1,0 +1,1659 @@
+@import url("fonts.css");
+
+/* Warna, font, dan gaya umum halaman. */
+:root {
+  --navy: #091c49;
+  --deep: #071638;
+  --blue: #99dfed;
+  --aqua: #a6e8f1;
+  --ink: #e8f5ff;
+  --muted: #b9cce8;
+  --line: #395684;
+  --pale: #102956;
+  --cartoon: "Lilita One", "Baloo 2", sans-serif;
+  --body: "Baloo 2", sans-serif;
+}
+body {
+  background: #091c49;
+  color: var(--ink);
+  font-family: var(--body);
+  font-size: 18px;
+  line-height: 1.7;
+  background-image:
+    radial-gradient(circle at 30% 10%, #a8d9ff45 1px, transparent 2px),
+    radial-gradient(circle at 80% 50%, #a8d9ff30 1px, transparent 2px);
+  background-size:
+    139px 139px,
+    211px 211px;
+}
+h1,
+h2,
+h3,
+.brand {
+  font-family: var(--cartoon);
+  font-weight: 400;
+  letter-spacing: 0.2px;
+}
+h2 {
+  font-size: clamp(38px, 4.2vw, 57px);
+  line-height: 1.1;
+  text-shadow: 0 4px 0 #05112e;
+  margin-bottom: 25px;
+}
+h3 {
+  font-size: 26px;
+}
+p {
+  line-height: 1.65;
+}
+button,
+input {
+  font-family: var(--body);
+}
+/* Logo, navigasi, dan tombol pada bagian atas halaman. */
+header {
+  background: #081735ed;
+  border-bottom: 2px solid #33568b;
+  box-shadow: 0 5px 0 #020b201c;
+  padding-top: 7px;
+  padding-bottom: 7px;
+  backdrop-filter: blur(18px);
+}
+.brand {
+  font-size: 19px;
+  letter-spacing: 0.5px;
+  color: white;
+}
+.brand img {
+  width: 73px;
+  height: 73px;
+  border-radius: 0;
+  filter: drop-shadow(0 3px 0 #183561);
+}
+.brand small {
+  font-family: var(--body);
+  font-size: 10px;
+  letter-spacing: 1.6px;
+  color: #98cadd;
+}
+.brand:hover {
+  color: var(--aqua);
+}
+nav {
+  gap: 22px;
+  font-family: var(--cartoon);
+  font-weight: 400;
+  font-size: 17px;
+}
+nav a:hover {
+  color: #b5f2ff;
+  transform: rotate(-3deg);
+}
+.button {
+  background: #9ee3ed;
+  color: #10274d;
+  border: 2px solid #e6fcff;
+  border-radius: 16px 12px 18px 12px;
+  font-family: var(--cartoon);
+  font-weight: 400;
+  font-size: 19px;
+  letter-spacing: 0.4px;
+  box-shadow: 0 5px 0 #447a9a;
+  padding: 12px 25px;
+}
+.button:hover {
+  color: #10274d;
+  background: #d0f8fb;
+  transform: translateY(-3px) rotate(-1deg);
+  box-shadow: 0 8px 0 #447a9a;
+}
+.button.small {
+  font-size: 17px;
+  border-radius: 13px;
+  padding: 8px 18px;
+  box-shadow: 0 3px 0 #447a9a;
+}
+/* Tampilan beranda, judul, banner, dan tombol utama. */
+.hero {
+  background: #0b1e49;
+  overflow: hidden;
+  isolation: isolate;
+  min-height: 790px;
+  padding-bottom: 45px;
+}
+.hero:before {
+  display: none;
+}
+.hero-heading {
+  position: relative;
+  z-index: 3;
+  text-align: center;
+  padding-top: 29px;
+  pointer-events: none;
+}
+.mini-sticker {
+  font-size: 11px;
+  letter-spacing: 2.8px;
+  color: #b2eaf2;
+  font-weight: 700;
+}
+.hero-heading p {
+  font: 400 28px var(--cartoon);
+  margin: 4px 0 0;
+  color: white;
+  text-shadow: 0 3px 0 #0a1a44;
+}
+.banner-stage {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 720px;
+  z-index: -1;
+}
+.banner-stage:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    0deg,
+    #0b1e49 0%,
+    #0b1e49ed 6%,
+    #0b1e4960 25%,
+    transparent 51%,
+    #091a4260 85%,
+    #0b1e49df 100%
+  );
+}
+.world-banner {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 38%;
+  mask-image: linear-gradient(
+    90deg,
+    transparent,
+    #000 9%,
+    #000 91%,
+    transparent
+  );
+  opacity: 0.88;
+}
+.hero-foreground {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-top: 290px;
+  padding-bottom: 5px;
+}
+.hero-identity {
+  max-width: 510px;
+  text-shadow: 0 2px 8px #051335;
+}
+.hero-logo {
+  width: 210px;
+  height: 160px;
+  object-fit: contain;
+  object-position: center;
+  filter: drop-shadow(0 4px 8px #00123190);
+  margin-left: -13px;
+  margin-bottom: -12px;
+}
+.hero h1 {
+  font-size: 27px;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  line-height: 1.15;
+  margin: 5px 0 13px;
+}
+.hero-identity p {
+  font-size: 19px;
+  color: #e0edff;
+  margin: 0;
+  line-height: 1.5;
+}
+.actions {
+  margin: 23px 0 10px;
+  gap: 25px;
+}
+.video-link {
+  font: 400 17px var(--cartoon);
+  color: #e5f6ff;
+}
+.video-link span {
+  background: #164172;
+  border: 2px solid #97cee6;
+  width: 38px;
+  height: 38px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0;
+  box-shadow: 0 3px 0 #07122a;
+  font-size: 13px;
+}
+.hero-ticket {
+  transform: rotate(6deg);
+  background: #bde8ed;
+  color: #12335c;
+  border: 4px solid #f2fdff;
+  border-radius: 22px 16px 25px 17px;
+  padding: 20px 27px;
+  text-align: center;
+  margin: 0 20px 17px 0;
+  box-shadow:
+    0 8px 0 #386b8f,
+    0 0 0 2px #16456c;
+  position: relative;
+}
+.hero-ticket:before {
+  content: "";
+  position: absolute;
+  top: -15px;
+  left: 37%;
+  width: 65px;
+  height: 23px;
+  background: #dce3d4aa;
+  transform: rotate(-8deg);
+}
+.hero-ticket span {
+  font-size: 10px;
+  letter-spacing: 2px;
+  display: block;
+  font-weight: 700;
+}
+.hero-ticket strong {
+  font: 400 26px/1.1 var(--cartoon);
+  display: block;
+  margin: 9px 0;
+}
+.hero-ticket small {
+  font-size: 12px;
+}
+.scroll-cue {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: center;
+  font-size: 13px;
+  color: #a6bddc;
+  margin: 21px auto 0;
+}
+.scroll-cue span {
+  font-size: 22px;
+}
+.hero-sky {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+.hero-sky span {
+  position: absolute;
+  color: #d0f5ff;
+  text-shadow: 0 0 20px #58c8ff;
+  font-size: 28px;
+  animation: twinkle 4s ease-in-out infinite;
+}
+.hero-sky span:nth-child(1) {
+  top: 16%;
+  left: 8%;
+}
+.hero-sky span:nth-child(2) {
+  top: 36%;
+  right: 7%;
+  font-size: 50px;
+  animation-delay: 1s;
+}
+.hero-sky span:nth-child(3) {
+  top: 12%;
+  right: 15%;
+  color: #ffdea0;
+  font-size: 20px;
+}
+.hero-sky span:nth-child(4) {
+  bottom: 15%;
+  left: 48%;
+  font-size: 40px;
+}
+.hero-sky span:nth-child(5) {
+  top: 40%;
+  left: 3%;
+  font-size: 19px;
+  animation-delay: 2s;
+}
+/* Deretan angka ringkas tentang sekolah. */
+.facts {
+  position: relative;
+  margin: 15px auto 0;
+  max-width: 1140px;
+  background: #193866;
+  border: 2px solid #4d76a1;
+  border-radius: 30px 20px 28px 20px;
+  box-shadow: 0 7px 0 #05112d;
+  padding: 27px 20px;
+}
+.facts div {
+  border-color: #4a658c;
+}
+.facts strong {
+  font: 400 37px var(--cartoon);
+  color: #bcebf0;
+  text-shadow: 0 3px 0 #15315b;
+}
+.facts span {
+  font-size: 14px;
+  color: #c5d7ef;
+}
+.section {
+  padding-top: 90px;
+  padding-bottom: 90px;
+}
+.section .eyebrow {
+  font-size: 12px;
+  color: #a8e4f2;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+.school-photo > img {
+  border: 6px solid #d6f3f7;
+  box-shadow: 8px 9px 0 #365b88;
+  border-radius: 55px 22px 50px 22px;
+  transform: rotate(-2deg);
+  height: 470px;
+}
+.school-photo:after {
+  content: "✦";
+  position: absolute;
+  right: -20px;
+  top: -33px;
+  font-size: 65px;
+  color: #fae0a5;
+  text-shadow: 3px 4px 0 #294d78;
+}
+.image-label {
+  background: #d7f4f3;
+  color: #1c4163;
+  border: 2px solid #4a8099;
+  box-shadow: 0 4px 0 #234166;
+  border-radius: 12px;
+  bottom: 15px;
+  left: 28px;
+  transform: rotate(-2deg);
+  font-size: 13px;
+}
+.split p {
+  color: #bfcee6;
+  font-size: 17px;
+}
+.heading-spark {
+  color: #ffe2a5;
+  display: inline-block;
+  font-size: 40px;
+  transform: rotate(12deg);
+}
+.tags span {
+  background: #23466d;
+  border: 1px solid #7197b8;
+  color: #c0edf2;
+  font-size: 14px;
+  border-radius: 12px;
+  transform: rotate(-2deg);
+}
+.tags span:nth-child(2) {
+  transform: rotate(2deg);
+  background: #31537b;
+}
+.text-link {
+  font-size: 16px;
+  color: #b2eaf2;
+  border-bottom: 2px dashed #6a9ec3;
+}
+.text-link:hover {
+  color: white;
+}
+/* Tata letak visi dan misi sekolah. */
+.vision {
+  background: #193a66;
+  border: 2px solid #4976a5;
+  box-shadow: 0 7px 0 #041433;
+  border-radius: 35px 18px 35px 18px;
+  position: relative;
+  overflow: hidden;
+}
+.vision h2 {
+  font-size: 39px;
+  color: #b7ebed;
+  position: relative;
+  z-index: 1;
+}
+.vision h3 {
+  font-size: 25px;
+}
+.vision-star {
+  font-size: 100px;
+  color: #f4db9b;
+}
+.mission {
+  font-size: 16px;
+  color: #d0e0f4;
+}
+.mission li::marker {
+  color: #a4e1ea;
+}
+/* Foto dan sambutan kepala sekolah. */
+.principal {
+  background: #102c58;
+  border: 2px solid #2d527f;
+  border-radius: 30px;
+  padding: 25px;
+  gap: 35px;
+}
+.principal > img {
+  border: 4px solid #c6e7ee;
+  border-radius: 45px 14px 40px 14px;
+  transform: rotate(-3deg);
+  box-shadow: 4px 5px 0 #426c98;
+  width: 200px;
+  flex-shrink: 0;
+}
+.principal p {
+  font-size: 16px;
+  color: #c6d5eb;
+}
+.principal strong {
+  color: #b9e8ef;
+}
+.principal small {
+  font-size: 13px;
+}
+.profile-tools {
+  gap: 15px;
+}
+.profile-tools > * {
+  background: #193962;
+  border: 2px solid #5e86ad;
+  color: #e1f7ff;
+  border-radius: 14px;
+  font-size: 15px;
+  font-weight: 600;
+  box-shadow: 0 4px 0 #04142e;
+}
+.profile-tools > *:hover {
+  background: #2a517f;
+  color: white;
+}
+.pale {
+  background: #102956;
+  background-image: radial-gradient(#88bde11a 1px, transparent 1px);
+  background-size: 16px 16px;
+  position: relative;
+  border-top: 2px solid #30517e;
+  border-bottom: 2px solid #30517e;
+}
+.pale:before {
+  content: "✧";
+  position: absolute;
+  top: 25px;
+  right: 5%;
+  font-size: 70px;
+  color: #5c91bb45;
+  pointer-events: none;
+}
+.section-head p:not(.eyebrow) {
+  font-size: 17px;
+  color: #bacee8;
+  max-width: 390px;
+}
+/* Tampilan filter dan kartu jurusan. */
+.filters {
+  gap: 12px;
+  margin: 32px 0;
+}
+.filters button {
+  font-size: 16px;
+  background: #173665;
+  color: #cfe5fa;
+  border: 2px solid #5277a3;
+  padding: 8px 20px;
+  border-radius: 15px;
+  font-weight: 600;
+  box-shadow: 0 4px 0 #071b40;
+}
+.filters button.active {
+  background: #b9edf1;
+  color: #133461;
+  border-color: #ebfcff;
+  transform: rotate(-2deg);
+  box-shadow: 0 4px 0 #568fac;
+}
+.major {
+  background: #e2f3f8;
+  color: #163359;
+  border: 4px solid #c4e7f4;
+  border-radius: 33px 18px 30px 18px;
+  box-shadow: 5px 7px 0 #051b3c;
+  overflow: hidden;
+  position: relative;
+}
+.major:nth-child(2n) {
+  border-radius: 18px 33px 18px 30px;
+}
+.major:nth-child(3n) {
+  background: #d5e9f5;
+}
+.major:hover {
+  transform: translateY(-7px) rotate(-1deg);
+  box-shadow: 7px 12px 0 #051b3c;
+}
+.major img {
+  border-radius: 28px 14px 26px 8px;
+  border-bottom: 4px solid #adcddd;
+  height: 210px;
+}
+.major .card-body {
+  padding: 24px;
+}
+.major .category {
+  color: #3b6d88;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+.major h3 {
+  font-size: 26px;
+  line-height: 1.1;
+  min-height: 58px;
+  color: #14365b;
+}
+.major p {
+  font-size: 16px;
+  color: #486481;
+  min-height: 80px;
+}
+.major button {
+  font-family: var(--cartoon);
+  font-size: 17px;
+  background: #b3dfe9;
+  color: #173b67;
+  border: 2px solid #7199b6;
+  border-radius: 12px;
+  padding: 7px 16px;
+  box-shadow: 0 3px 0 #88aac4;
+}
+.grid {
+  gap: 29px;
+}
+/* Foto fasilitas dan galeri praktik. */
+.gallery-photo {
+  background: #213f6e;
+  border: 4px solid #c5e8f2;
+  border-radius: 40px 18px 35px 18px;
+  box-shadow: 5px 6px 0 #345b84;
+  transform: rotate(-1deg);
+}
+.gallery-photo img {
+  border-radius: 30px 12px 27px 12px;
+}
+.gallery-photo span {
+  font-family: var(--cartoon);
+  font-size: 19px;
+  padding: 18px;
+}
+.facility-list details {
+  border-color: #45628d;
+}
+.facility-list summary {
+  font-family: var(--cartoon);
+  font-size: 23px;
+  font-weight: 400;
+  color: #d8eef7;
+}
+.facility-list summary:after {
+  color: #acdfea;
+}
+.facility-list p {
+  font-size: 16px;
+  color: #c1d0e7;
+}
+.gallery-strip {
+  gap: 22px;
+  margin-top: 35px;
+}
+.gallery-strip button {
+  border: 4px solid #c5e5ef;
+  border-radius: 25px 12px 26px 12px;
+  box-shadow: 4px 5px 0 #3c6592;
+  transform: rotate(2deg);
+}
+.gallery-strip button:nth-child(2n) {
+  transform: rotate(-2deg);
+}
+.gallery-strip button:hover {
+  transform: rotate(0) translateY(-4px);
+}
+.gallery-strip span {
+  font-size: 15px;
+  background: linear-gradient(transparent, #091b40);
+  padding-top: 30px;
+  font-weight: 600;
+}
+/* Pencarian dan kartu berita. */
+.news-controls {
+  align-items: center;
+  margin-bottom: 23px;
+}
+.news-controls .filters {
+  margin: 0;
+}
+.search {
+  background: #183964;
+  border: 2px solid #527aa3;
+  border-radius: 15px;
+  padding: 7px 16px;
+  color: #badde7;
+}
+.search input {
+  color: white;
+  font-size: 16px;
+  width: 215px;
+}
+.search input::placeholder {
+  color: #b7cee5;
+}
+.news article {
+  background: #193b69;
+  border: 2px solid #6d9abd;
+  border-radius: 30px 16px 30px 16px;
+  box-shadow: 4px 6px 0 #071a3d;
+  transition: transform 0.2s;
+}
+.news article:hover {
+  transform: translateY(-5px);
+}
+.news img {
+  border-radius: 27px 13px 24px 8px;
+  height: 210px;
+}
+.news h3 {
+  font-size: 24px;
+  line-height: 1.2;
+  color: #e4f4ff;
+}
+.news article a:hover h3 {
+  color: #b5f2ef;
+}
+.news .category {
+  color: #a6d8e7;
+  font-size: 12px;
+}
+.news article .text-link {
+  font-size: 15px;
+}
+.source-note {
+  font-size: 14px;
+  color: #aabfda;
+}
+/* Tata letak kartu layanan sekolah. */
+.services {
+  gap: 28px;
+}
+.services a {
+  background: #193965;
+  border: 2px solid #5b7fa7;
+  border-radius: 26px 17px 28px 17px;
+  box-shadow: 0 6px 0 #041430;
+  padding: 26px;
+  position: relative;
+}
+.services a:hover {
+  transform: rotate(-2deg);
+  color: #eafaff;
+}
+.services span {
+  color: #a5e8ef;
+  font-size: 35px;
+}
+.services h3 {
+  font-size: 27px;
+}
+.services p {
+  font-size: 16px;
+  color: #b8cce6;
+}
+/* Panel informasi pendaftaran siswa baru. */
+.admissions {
+  background:
+    radial-gradient(ellipse at 20% 60%, #29568b, transparent 65%), #102754;
+  border-block: 3px solid #5279a0;
+  position: relative;
+}
+.admissions:before {
+  content: "✦";
+  position: absolute;
+  right: 47%;
+  top: 30px;
+  color: #e8d7a0;
+  font-size: 50px;
+}
+.admissions h2 {
+  font-size: 53px;
+}
+.admissions p {
+  font-size: 18px;
+  color: #d1def0;
+}
+.outline {
+  font: 400 18px var(--cartoon);
+  border: 2px solid #8ebacf;
+  background: #234776;
+  border-radius: 14px;
+  box-shadow: 0 4px 0 #071e45;
+}
+.admission-contacts {
+  font-size: 15px;
+  border-color: #537395;
+}
+.admission-contacts span {
+  font-size: 14px;
+  color: #aee4ee;
+}
+.admission-poster {
+  border: 5px solid #c7edf3;
+  border-radius: 30px 18px 28px 18px;
+  background: #badde9;
+  box-shadow: 8px 9px 0 #51769b;
+  transform: rotate(3deg);
+  padding: 10px;
+}
+.admission-poster img {
+  border-radius: 19px 10px 19px 10px;
+}
+.admission-poster span {
+  font: 400 16px var(--cartoon);
+  color: #203b62;
+  padding: 13px 0 4px;
+}
+.contact-grid h3 {
+  font-size: 25px;
+}
+.contact-grid p,
+.contact-grid a:not(.button) {
+  font-size: 17px;
+  color: #bed4ec;
+}
+.contact-grid .button {
+  font-size: 17px;
+}
+/* Tata letak informasi kontak. */
+.contact-grid {
+  gap: 40px;
+}
+.contact-grid > div {
+  border-top: 2px dashed #5c7b9e;
+  padding-top: 22px;
+}
+footer {
+  background: #06132e;
+  border-top: 2px solid #294c75;
+}
+.footer-brand img {
+  width: 90px;
+  filter: drop-shadow(0 2px 3px #58a5df40);
+}
+.footer-brand strong {
+  font: 400 23px var(--cartoon);
+}
+.footer-brand p {
+  font-size: 16px;
+  color: #9bc3da;
+}
+.footer-brand > a {
+  font-size: 15px;
+  color: #addbe9;
+}
+.footer-bottom {
+  color: #9fb4d0;
+  border-color: #2f466a;
+  font-size: 13px;
+}
+footer .source-note {
+  font-size: 12px;
+}
+/* Jendela detail, gambar, dan tabel guru. */
+dialog {
+  background: #102b56;
+  color: #e5f4ff;
+  border: 4px solid #b9e6ee;
+  border-radius: 30px;
+  box-shadow:
+    8px 9px 0 #2b507c,
+    0 25px 100px #00142a50;
+}
+dialog::backdrop {
+  background: #030d26e3;
+}
+.close {
+  background: #b6e9ed;
+  color: #12335e;
+  border: 2px solid #edffff;
+  width: 40px;
+  height: 40px;
+  box-shadow: 0 3px 0 #5d8fa9;
+}
+.modal-title {
+  font-size: 38px;
+  color: #bdeef0;
+}
+.modal-major-image {
+  border: 4px solid #b4dce9;
+  border-radius: 24px 13px 24px 13px;
+}
+.modal-text {
+  color: #c7d9ed;
+  font-size: 17px;
+}
+.modal-image {
+  border-radius: 16px;
+}
+.teacher-search {
+  background: #e7f7fb;
+  color: #17385d;
+  font-size: 16px;
+  border-radius: 13px;
+}
+table {
+  font-size: 15px;
+}
+td,
+th {
+  border-color: #41628c;
+}
+tr:first-child {
+  background: #284d78;
+}
+.menu-toggle {
+  background: #214573;
+  color: #d4f2f9;
+  border: 2px solid #749bbd;
+  border-radius: 12px;
+  box-shadow: 0 3px 0 #06142f;
+}
+.skip {
+  color: #12335d;
+}
+.category {
+  color: #a0d0df;
+}
+.section-head .text-link {
+  white-space: normal;
+}
+.section-head {
+  gap: 30px;
+}
+.facts + .section {
+  padding-top: 100px;
+}
+@keyframes twinkle {
+  0%,
+  100% {
+    opacity: 0.45;
+    transform: scale(0.85) rotate(0);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.12) rotate(10deg);
+  }
+}
+/* Penyesuaian tampilan berdasarkan ukuran layar. */
+
+@media (min-width: 1550px) {
+  .world-banner {
+    object-fit: contain;
+  }
+  .banner-stage {
+    height: 800px;
+  }
+  .hero {
+    min-height: 860px;
+  }
+  .hero-foreground {
+    margin-top: 340px;
+  }
+}
+@media (max-width: 1100px) {
+  nav {
+    gap: 15px;
+    font-size: 15px;
+  }
+  .brand {
+    font-size: 16px;
+  }
+  .brand img {
+    width: 60px;
+    height: 60px;
+  }
+  .brand small {
+    font-size: 9px;
+  }
+  .hero-foreground {
+    margin-top: 285px;
+  }
+  .hero h1 {
+    font-size: 27px;
+  }
+  .hero-ticket {
+    margin-right: 10px;
+  }
+  .admissions h2 {
+    font-size: 45px;
+  }
+}
+@media (max-width: 850px) {
+  nav {
+    background: #0c2450;
+    top: 76px;
+    border-bottom: 2px solid #5781ab;
+    font-size: 20px;
+    padding: 20px 30px;
+  }
+  .hero {
+    min-height: 800px;
+  }
+  .hero-foreground {
+    margin-top: 300px;
+  }
+  .banner-stage {
+    height: 640px;
+  }
+  .hero-ticket {
+    padding: 16px;
+    transform: rotate(5deg);
+    max-width: 200px;
+  }
+  .hero-ticket strong {
+    font-size: 23px;
+  }
+  .hero-identity p {
+    font-size: 17px;
+  }
+  .hero-heading p {
+    font-size: 26px;
+  }
+  .hero h1 {
+    font-size: 25px;
+  }
+  .vision h2 {
+    font-size: 33px;
+  }
+  .services {
+    gap: 18px;
+  }
+  .services a {
+    padding: 20px;
+  }
+  .admissions h2 {
+    font-size: 40px;
+  }
+  .facts {
+    margin-left: 25px;
+    margin-right: 25px;
+  }
+  .major h3 {
+    font-size: 25px;
+  }
+  .principal {
+    padding: 22px;
+  }
+  .contact-grid > div:last-child {
+    grid-column: auto;
+  }
+  .contact-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 600px) {
+  html {
+    scroll-padding-top: 88px;
+  }
+  header {
+    padding: 7px 17px;
+    gap: 10px;
+  }
+  .brand {
+    font-size: 16px;
+  }
+  .brand img {
+    width: 58px;
+    height: 58px;
+  }
+  .brand small {
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+  nav {
+    top: 74px;
+  }
+  .hero {
+    min-height: 0;
+    padding-bottom: 26px;
+  }
+  .hero-heading {
+    padding: 25px 15px 0;
+  }
+  .mini-sticker {
+    font-size: 9px;
+    letter-spacing: 1.7px;
+  }
+  .hero-heading p {
+    font-size: 25px;
+    margin-top: 8px;
+  }
+  .banner-stage {
+    top: 75px;
+    height: 335px;
+    width: 100%;
+    overflow: hidden;
+  }
+  .world-banner {
+    object-fit: cover;
+    object-position: center center;
+    mask-image: linear-gradient(0deg, transparent, #000 15%, #000 95%);
+    opacity: 1;
+  }
+  .banner-stage:after {
+    background: linear-gradient(
+      0deg,
+      #0b1e49 0%,
+      #0b1e4980 14%,
+      transparent 43%,
+      #0b1e4930 80%,
+      #0b1e49 100%
+    );
+  }
+  .hero-foreground {
+    margin-top: 220px;
+    padding: 0 25px;
+    display: block;
+  }
+  .hero-logo {
+    width: 155px;
+    height: 124px;
+    margin-left: -12px;
+    margin-bottom: -4px;
+  }
+  .hero h1 {
+    font-size: 25px;
+    line-height: 1.2;
+    letter-spacing: 0.4px;
+    margin: 0 0 12px;
+  }
+  .hero-identity p {
+    font-size: 17px;
+    line-height: 1.55;
+  }
+  .hero .actions {
+    gap: 19px;
+    margin: 22px 0 5px;
+    align-items: center;
+  }
+  .button {
+    font-size: 17px;
+    padding: 11px 19px;
+    border-radius: 13px;
+  }
+  .video-link {
+    font-size: 15px;
+    gap: 8px;
+  }
+  .video-link span {
+    width: 32px;
+    height: 32px;
+    font-size: 11px;
+  }
+  .hero-ticket {
+    position: absolute;
+    right: 23px;
+    top: 25px;
+    max-width: 145px;
+    padding: 12px 10px;
+    border-width: 3px;
+    border-radius: 18px 12px 18px 12px;
+    margin: 0;
+    box-shadow: 0 5px 0 #386b8f;
+  }
+  .hero-ticket span {
+    font-size: 7px;
+    letter-spacing: 1px;
+  }
+  .hero-ticket strong {
+    font-size: 21px;
+    margin: 7px 0;
+  }
+  .hero-ticket small {
+    font-size: 9px;
+  }
+  .hero-ticket:before {
+    width: 42px;
+    height: 15px;
+    top: -10px;
+  }
+  .scroll-cue {
+    margin-top: 28px;
+    font-size: 12px;
+  }
+  .hero-sky span:nth-child(1) {
+    top: 17%;
+    left: 4%;
+    font-size: 18px;
+  }
+  .hero-sky span:nth-child(2) {
+    top: 38%;
+    right: 3%;
+    font-size: 25px;
+  }
+  .hero-sky span:nth-child(3) {
+    top: 11%;
+    right: 5%;
+    font-size: 16px;
+  }
+  .hero-sky span:nth-child(4) {
+    display: none;
+  }
+  .hero-sky span:nth-child(5) {
+    top: 49%;
+    left: 4%;
+  }
+  .facts {
+    margin: 7px 20px 0;
+    padding: 23px 8px;
+    gap: 25px 0;
+    border-radius: 25px 16px 25px 16px;
+  }
+  .facts strong {
+    font-size: 32px;
+  }
+  .facts span {
+    font-size: 12px;
+    display: block;
+    line-height: 1.4;
+    padding: 0 7px;
+  }
+  .facts + .section {
+    padding-top: 65px;
+  }
+  .section {
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+  .section .eyebrow {
+    font-size: 11px;
+  }
+  h2 {
+    font-size: 38px;
+    line-height: 1.12;
+  }
+  .school-photo > img {
+    height: 335px;
+    border-width: 4px;
+    border-radius: 38px 17px 35px 17px;
+    box-shadow: 5px 6px 0 #365b88;
+  }
+  .school-photo:after {
+    font-size: 49px;
+    right: -8px;
+    top: -25px;
+  }
+  .image-label {
+    left: 17px;
+    bottom: 12px;
+    font-size: 11px;
+    padding: 7px 10px;
+  }
+  .split {
+    gap: 38px;
+  }
+  .split p {
+    font-size: 16px;
+  }
+  .vision {
+    padding: 26px;
+    border-radius: 27px 16px 27px 16px;
+    margin-top: 30px;
+  }
+  .vision h2 {
+    font-size: 35px;
+  }
+  .vision h3 {
+    font-size: 25px;
+  }
+  .mission {
+    font-size: 15px;
+    line-height: 1.6;
+    padding-left: 16px;
+  }
+  .mission li {
+    padding-left: 4px;
+    margin-bottom: 12px;
+  }
+  .principal {
+    padding: 22px;
+    border-radius: 27px;
+    margin-top: 35px;
+  }
+  .principal > img {
+    width: 100%;
+    height: 245px;
+    border-radius: 30px 12px 28px 12px;
+    margin-bottom: 26px;
+    transform: rotate(-2deg);
+  }
+  .principal h3 {
+    font-size: 27px;
+  }
+  .principal p {
+    font-size: 16px;
+  }
+  .principal small {
+    font-size: 12px;
+  }
+  .profile-tools {
+    gap: 12px;
+  }
+  .profile-tools > * {
+    font-size: 14px;
+    padding: 9px 12px;
+  }
+  .section-head p:not(.eyebrow) {
+    font-size: 16px;
+    margin-top: 20px;
+  }
+  .section-head h2 {
+    font-size: 37px;
+  }
+  .filters {
+    gap: 10px;
+    margin: 25px 0;
+  }
+  .filters button {
+    font-size: 14px;
+    padding: 7px 13px;
+    border-radius: 12px;
+  }
+  .grid {
+    gap: 26px;
+  }
+  .major {
+    border-width: 3px;
+    border-radius: 30px 16px 30px 16px;
+  }
+  .major .card-body {
+    padding: 24px;
+  }
+  .major img {
+    height: 220px;
+  }
+  .major h3 {
+    font-size: 29px;
+    min-height: 0;
+    margin-bottom: 13px;
+  }
+  .major p {
+    font-size: 16px;
+    min-height: 0;
+  }
+  .major button {
+    font-size: 17px;
+  }
+  .major .category {
+    font-size: 11px;
+  }
+  .gallery-photo {
+    border-radius: 30px 15px 28px 15px;
+  }
+  .gallery-photo img {
+    height: 250px;
+  }
+  .gallery-photo span {
+    font-size: 18px;
+  }
+  .facility-list summary {
+    font-size: 23px;
+  }
+  .facility-list p {
+    font-size: 16px;
+  }
+  .gallery-strip {
+    gap: 18px;
+  }
+  .gallery-strip img {
+    height: 140px;
+  }
+  .gallery-strip span {
+    font-size: 12px;
+    padding: 25px 8px 8px;
+  }
+  .gallery-strip button {
+    border-width: 3px;
+    border-radius: 20px 10px 20px 10px;
+  }
+  .news-controls {
+    display: block;
+    margin-bottom: 25px;
+  }
+  .news-controls .filters {
+    margin: 20px 0;
+  }
+  .search input {
+    width: 100%;
+    font-size: 16px;
+  }
+  .search {
+    padding: 8px 14px;
+  }
+  .news img {
+    height: 220px;
+  }
+  .news h3 {
+    font-size: 27px;
+  }
+  .news article > div {
+    padding: 22px;
+  }
+  .services {
+    gap: 23px;
+  }
+  .services a {
+    padding: 23px;
+  }
+  .services h3 {
+    font-size: 27px;
+  }
+  .services p {
+    font-size: 16px;
+  }
+  .admissions {
+    padding: 55px 0;
+  }
+  .admissions h2 {
+    font-size: 43px;
+  }
+  .admissions p {
+    font-size: 17px;
+  }
+  .admissions:before {
+    font-size: 35px;
+    right: 24px;
+    top: 20px;
+  }
+  .admission-contacts {
+    font-size: 15px;
+    gap: 15px;
+  }
+  .admission-contacts span {
+    font-size: 14px;
+    margin-left: 8px;
+  }
+  .admission-poster {
+    max-width: 310px;
+    transform: rotate(2deg);
+    margin: 8px auto;
+  }
+  .admission-poster span {
+    font-size: 16px;
+  }
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .contact-grid h3 {
+    font-size: 26px;
+    margin-bottom: 13px;
+  }
+  .contact-grid p,
+  .contact-grid a:not(.button) {
+    font-size: 17px;
+  }
+  .contact-grid > div:last-child a {
+    margin-right: 17px;
+  }
+  .footer-brand {
+    gap: 9px;
+    flex-wrap: wrap;
+  }
+  .footer-brand img {
+    width: 67px;
+  }
+  .footer-brand strong {
+    font-size: 18px;
+  }
+  .footer-brand p {
+    font-size: 14px;
+  }
+  .footer-brand > a {
+    font-size: 12px;
+    max-width: 55px;
+  }
+  .footer-bottom {
+    font-size: 12px;
+  }
+  .source-note {
+    font-size: 13px;
+  }
+  dialog {
+    padding: 22px;
+    border-width: 3px;
+    border-radius: 25px;
+  }
+  .modal-title {
+    font-size: 30px;
+  }
+  .modal-text {
+    font-size: 16px;
+  }
+  .modal-major-image {
+    border-width: 3px;
+  }
+  .close {
+    width: 35px;
+    height: 35px;
+  }
+  .teacher-search {
+    font-size: 16px;
+  }
+  .table-wrap {
+    font-size: 14px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-sky span {
+    animation: none;
+  }
+}
+.hero .actions {
+  text-shadow: none;
+}
+@media (max-width: 600px) {
+  .banner-stage {
+    top: 95px;
+    height: 265px;
+  }
+  .world-banner {
+    object-fit: contain;
+    mask-image: linear-gradient(
+      0deg,
+      transparent,
+      #000 9%,
+      #000 91%,
+      transparent
+    );
+  }
+  .hero-foreground {
+    margin-top: 205px;
+  }
+  .banner-stage:after {
+    background: linear-gradient(
+      0deg,
+      #0b1e49,
+      transparent 24%,
+      transparent 77%,
+      #0b1e49
+    );
+  }
+}
+@media (max-width: 600px) {
+  .hero-ticket {
+    width: 145px;
+    max-width: none;
+    top: 18px;
+    padding: 12px 8px;
+    right: 25px;
+  }
+  .hero-ticket strong {
+    font-size: 17px;
+    line-height: 1.12;
+    margin: 6px 0;
+    white-space: nowrap;
+  }
+  .hero-ticket span {
+    font-size: 7px;
+  }
+  .hero-ticket small {
+    font-size: 8px;
+  }
+  .hero .actions {
+    gap: 17px;
+  }
+  .hero-logo {
+    height: 124px;
+  }
+}
+@media (max-width: 600px) {
+  .hero-ticket {
+    top: -15px;
+  }
+  .world-banner {
+    height: auto;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    mask-image: linear-gradient(
+      0deg,
+      transparent,
+      #000 15%,
+      #000 88%,
+      transparent
+    );
+  }
+}
+/* Light polish: framed navigation, gentler layers and crisp photo cards. */
+header {
+  background: linear-gradient(120deg, #091630f5, #112851f5);
+  border-bottom: 1px solid #7fabe15c;
+  box-shadow: 0 8px 30px #020b282b;
+}
+.brand img {
+  object-fit: contain;
+  filter: drop-shadow(0 3px 6px #020817);
+}
+nav a:not(.button) {
+  position: relative;
+  transition:
+    color 0.2s,
+    transform 0.2s;
+}
+nav a:not(.button):after {
+  content: "";
+  position: absolute;
+  height: 3px;
+  border-radius: 5px;
+  bottom: -7px;
+  left: 15%;
+  right: 15%;
+  background: #95b8ed;
+  transform: scaleX(0);
+  transition: transform 0.2s;
+}
+nav a:hover:after,
+nav a:focus-visible:after {
+  transform: scaleX(1);
+}
+.hero-heading p {
+  font-size: clamp(25px, 2.5vw, 34px);
+  text-shadow:
+    0 3px 0 #071b42,
+    0 0 25px #7099d64d;
+}
+.hero-heading em {
+  color: #bbd6ff;
+}
+.hero-identity h1 {
+  color: #f4f8ff;
+  text-shadow: 0 3px 0 #172c58;
+}
+.hero-ticket {
+  background: linear-gradient(140deg, #e2f0ff, #a8cbe9);
+  border-color: #eff7ff;
+  box-shadow:
+    0 7px 0 #47709c,
+    0 16px 35px #020b354d;
+}
+.facts {
+  background: linear-gradient(120deg, #203f70, #142f5b);
+  border-color: #719aca8c;
+  box-shadow:
+    0 6px 0 #071732,
+    0 16px 40px #030e2733;
+}
+.major,
+.news article,
+.services a {
+  transition:
+    transform 0.25s,
+    box-shadow 0.25s;
+}
+.news article:hover,
+.services a:hover {
+  box-shadow:
+    4px 10px 0 #061832,
+    0 15px 35px #040e2c55;
+}
+.major img,
+.news img {
+  transition: filter 0.25s;
+}
+.major:hover img,
+.news article:hover img {
+  filter: brightness(1.06);
+}
+.hero-logo {
+  filter: drop-shadow(0 5px 9px #00123199);
+}
+@media (max-width: 600px) {
+  .brand img {
+    width: 58px;
+    height: 58px;
+  }
+  .hero-heading {
+    padding-top: 24px;
+  }
+  .hero-ticket {
+    background: linear-gradient(140deg, #e2f0ff, #a8cbe9);
+  }
+  .facts {
+    border-radius: 25px 18px 25px 18px;
+  }
+  nav a:not(.button):after {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .major,
+  .news article,
+  .services a,
+  nav a:not(.button),
+  nav a:not(.button):after {
+    transition: none;
+  }
+}
